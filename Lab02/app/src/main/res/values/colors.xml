@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue1">#012a4a</color>
+    <color name="white">#FFFFFF</color>
+    <color name="blue2">#013a63</color>
+    <color name="blue3">#01497c</color>
+    <color name="blue4">#014f86</color>
+    <color name="blue5">#2a6f97</color>
+    <color name="blue6">#2c7da0</color>
+    <color name="blue7">#468faf</color>
+    <color name="blue8">#61a5c2</color>
+    <color name="blue9">#89c2d9</color>
+    <color name="blue10">#a9d6e5</color>
+</resources>
